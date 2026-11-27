@@ -150,7 +150,7 @@ Splash Screen
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Back2Me.git
+git clone https://github.com/maialielslik-cloud/Back2Me.git
 cd Back2Me
 flutter pub get
 ```
